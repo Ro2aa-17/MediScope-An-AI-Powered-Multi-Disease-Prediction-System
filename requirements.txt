@@ -4,3 +4,4 @@ numpy==2.2.6
 joblib==1.5.3
 streamlit
 plotly
+jolbib
